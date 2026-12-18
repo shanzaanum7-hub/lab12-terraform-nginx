@@ -1,17 +1,33 @@
-variable "aws_region" {
-  description = "AWS region for deployment"
-  type        = string
-  default     = "ap-south-1"
+variable "vpc_cidr_block" {
+  type = string
+}
+
+variable "subnet_cidr_block" {
+  type = string
+}
+
+variable "availability_zone" {
+  type = string
+}
+
+variable "env_prefix" {
+  type = string
 }
 
 variable "instance_type" {
-  description = "EC2 instance type"
-  type        = string
-  default     = "t3.micro"
+  type    = string
+  default = "t3.micro"
 }
 
-variable "project_name" {
-  description = "Name of the Terraform project"
-  type        = string
-  default     = "lab12-nginx"
+variable "public_key" {
+  type = string
+}
+
+variable "private_key" {
+  type = string
+}
+
+variable "aws_region" {
+  type    = string
+  default = "ap-south-1"
 }

@@ -1,8 +1,11 @@
-locals {
-  project_name = var.project_name
+data "http" "my_ip" {
+  url = "https://icanhazip.com"
 }
 
-output "configured_project_name" {
-  description = "Configured project name"
-  value       = local.project_name
+resource "aws_vpc" "myapp_vpc" {
+  cidr_block = var.vpc_cidr_block
+
+  tags = {
+    Name = "${var.env_prefix}-vpc"
+  }
 }
