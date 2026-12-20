@@ -1,33 +1,7 @@
-variable "vpc_cidr_block" {
-  type = string
-}
-
-variable "subnet_cidr_block" {
-  type = string
-}
-
-variable "availability_zone" {
-  type = string
-}
-
-variable "env_prefix" {
-  type = string
-}
-
-variable "instance_type" {
-  type    = string
-  default = "t3.micro"
-}
-
-variable "public_key" {
-  type = string
-}
-
-variable "private_key" {
-  type = string
-}
-
-variable "aws_region" {
-  type    = string
-  default = "ap-south-1"
-}
+variable "vpc_cidr_block" {}
+variable "subnet_cidr_block" {}
+variable "availability_zone" {}
+variable "env_prefix" {}
+variable "instance_type" {}
+variable "public_key" {}
+variable "private_key" {}

@@ -3,3 +3,8 @@
 *.tfstate.*
 *.tfvars
 *.pem
+.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.pem
